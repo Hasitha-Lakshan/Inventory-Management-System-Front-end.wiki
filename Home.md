@@ -8,7 +8,7 @@ This application is developed for the front-end of a web-based Inventory Managem
 
 
 
-![](https://i.ibb.co/0Fxx5tk/Final.png)
+![](https://i.ibb.co/SwGPLZM/ER-Diagram.png)
 
 
 
